@@ -7,14 +7,14 @@ function Users() {
 
   useEffect(() => {
     axios
-      .get(`http://localhost:3001/`)
+      .get(`https://server-i44q.onrender.com/`)
       .then((res) => setUsers(res.data))
       .catch((err) => console.log(err));
   }, []);
 
   const deleteUser = (id) => {
     axios
-      .delete(`http://localhost:3001/delete/${id}`)
+      .delete(`https://server-i44q.onrender.com/delete/${id}`)
       .then((res) => {
         console.log(res);
         setUsers(users.filter((user) => user._id !== id));
